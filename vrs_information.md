@@ -46,7 +46,7 @@ All times are **CET** (Warsaw). Both days of each open qualifier start at **18:0
 - At least **three of the five active players** must be Polish citizens throughout every match.
 - Players must be at least 14 on 18 January 2027. Under-18s need written consent from a parent or legal guardian.
 - Each organisation may enter only one team for the entire tournament. This limit includes academy teams.
-- Register five players and up to one substitute. Coaches are not permitted.
+- Register five players and up to one substitute. 
 
 ### Entry and payment
 
