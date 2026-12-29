@@ -18,7 +18,7 @@ Before its first match, each team must provide proof of age and citizenship for 
 
 ## 3. Rosters and substitutions
 
-- **Team size.** Register five players and up to one substitute. Coaches are not permitted in any stage, match room or team voice channel.
+- **Team size.** Register five players and up to one substitute.
 - **Captain.** Name a captain to report changes. Name and nickname changes require operator approval.
 - **Substitutions.** Notify the administrator before any change. All eligibility requirements still apply. If a team lacks a fifth player, the operator may approve an emergency replacement after reviewing the captain’s request.
 
