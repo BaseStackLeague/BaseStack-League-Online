@@ -2,7 +2,7 @@
 
 **Counter-Strike 2** · Online on FACEIT · Poland · 18 January–14 February 2027
 
-[Event overview](./README.md) · [Tournament rulebook](./RULEBOOK.md) ·
+· [Tournament rulebook](./RULEBOOK.md) ·
 
 ## 📋 Tournament overview
 
