@@ -2,7 +2,7 @@
 
 **Counter-Strike 2** · Online on FACEIT · Poland · 18 January–14 February 2027
 
-[Event overview](./README.md) · [Tournament rulebook](./RULEBOOK.md) · [Conflicts of interest](./conflict_of_interest.md)
+[Event overview](./README.md) · [Tournament rulebook](./RULEBOOK.md) ·
 
 ## 📋 Tournament overview
 
@@ -10,10 +10,10 @@
 | --- | --- |
 | Tournament operator | BrzózkaTV sp. z o.o. |
 | Organiser | BASE STACK sp. z o.o. |
-| Target classification | **Ranked Tier 2** · Inclusion in Valve Regional Standings (VRS) is unconfirmed |
-| Venue | Online only · No travel or visa region applies |
+| Target classification | **Ranked Tier 2**  |
+| Venue | Online only |
 | Direct invitations | None · No VRS invitations or wildcards |
-| VRS filters, starting rank, invite date | N/A (no direct invites) |
+| VRS filter | Poland |
 | Qualification | Four open qualifiers · Two places per qualifier |
 | Main stage | **8 teams** · Double elimination · All matches BO3 |
 | Prize pool | **PLN 21,000** across the top four teams |
@@ -125,7 +125,6 @@ A player may represent only one team throughout the tournament. A team that brea
 - **Fair play.** The same rules apply to every team. Cheating and match-fixing result in team disqualification. The operator publishes each disqualification and its reasons.
 - **Anti-cheat and cameras.** FACEIT Anti-Cheat is mandatory throughout. During the main stage, each player must keep themselves and their monitor visible via VDO.Ninja. Confirmed anti-cheat or mandatory camera violations result in team disqualification. A feed failure that is reported immediately and fixed during a technical pause is not a violation. Playing on without a feed after an administrator's warning, or deliberately obstructing it, is.
 - **Broadcast.** Administrators and the broadcast producer have direct access to the feeds. Player cameras appear on the live broadcast. The organiser does not record the feeds. Personal streams require a delay of at least 180 seconds.
-- **Conflicts of interest.** See the [operator’s declaration and reporting procedure](./conflict_of_interest.md).
 
 ---
 
